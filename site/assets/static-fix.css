@@ -1,0 +1,52 @@
+/* Static replica fix: the original site hides .main-content (opacity:0) until Vue mounts.
+   Pure static pages have no mount step, so make content visible immediately. */
+.main-content{opacity:1;pointer-events:auto}
+
+/* Force icon sizing: ensure .el-icon and its SVG children are constrained to 1em */
+.el-icon{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:1em !important;
+  height:1em !important;
+  line-height:1em !important;
+  font-size:inherit !important;
+  position:relative !important;
+}
+.el-icon svg{
+  width:1em !important;
+  height:1em !important;
+  display:block !important;
+}
+
+/* Sidebar menu icons: 18px */
+.menu-item .el-icon{
+  font-size:18px !important;
+  margin-right:10px !important;
+}
+
+/* Feature card icons: 24px */
+.feature-icon{
+  font-size:24px !important;
+}
+
+/* Feature card arrow icons: 16px */
+.feature-arrow{
+  font-size:16px !important;
+}
+
+/* Friend link title icon: 16px */
+.friend-link-title .el-icon{
+  font-size:16px !important;
+  margin-right:10px !important;
+}
+
+/* Collapse button icon */
+.collapse-btn .el-icon{
+  font-size:18px !important;
+}
+
+/* Announcement icon */
+.announcement-icon{
+  font-size:16px !important;
+}

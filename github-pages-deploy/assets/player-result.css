@@ -1,0 +1,182 @@
+/* Player result page styles — extracted from pubg.plus chunks (data-v-1eb04191 / 69a8afb0 / 5264437b / 0377be26 / 7482239b / 326a6a75 / faa30f7c) */
+
+/* ===== Hero card (PlayerHero) ===== */
+.player-hero{margin-top:16px;padding:16px 24px;border-radius:var(--radius-xl);background-color:var(--dark-surface)}
+.hero-head{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hero-identity{display:flex;align-items:center;gap:10px;min-width:0}
+.hero-platform{flex:none;width:22px;height:22px;object-fit:contain}
+.hero-name{min-width:0;margin:0;font-size:24px;font-weight:600;line-height:1.25;color:var(--text-primary);overflow-wrap:anywhere}
+.hero-actions{display:flex;flex:none;align-items:center;margin-left:4px;gap:2px}
+.hero-actions .hero-action-btn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:none;border-radius:6px;background:transparent;color:var(--el-color-info,#909399);cursor:pointer;transition:color .2s}
+.hero-actions .hero-action-btn:hover{color:var(--pubg-yellow)}
+.hero-actions .hero-action-btn.is-fav{color:var(--el-color-warning,#e6a23c)}
+.hero-actions .el-icon{font-size:18px}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:3px;font-size:12px;color:var(--text-secondary)}
+.hero-level{display:inline-flex;align-items:center;gap:6px;color:var(--text-primary)}
+.hero-tier{width:20px;height:20px;object-fit:contain}
+.hero-level-global{color:var(--text-secondary)}
+.hero-clan{display:inline-flex;align-items:center;gap:6px}
+.hero-clan-tag{color:var(--pubg-yellow)}
+.hero-join{margin-left:auto}
+.hero-stats-area{margin-top:16px}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:16px 20px;margin:0}
+.hero-stat{display:flex;flex-direction:column;gap:4px}
+.hero-stat dt{font-size:12px;line-height:1.2;color:var(--text-secondary)}
+.hero-stat dd{margin:4px 0 0;font-size:20px;font-weight:600;line-height:1.2;color:var(--text-primary);font-variant-numeric:tabular-nums}
+.hero-stat.is-primary dd{color:var(--pubg-yellow)}
+.hero-update-time{display:none}
+
+/* ===== Tab bar (PlayerTabBar) ===== */
+.player-tabbar-shell{--tabbar-mobile-top:50px;--tabbar-header-height:40px;--tabbar-glass-height:var(--tabbar-header-height);--tabbar-surface:rgba(18,18,18,.94);--tabbar-surface-mid:rgba(18,18,18,.86);position:relative;margin-top:16px}
+.tabbar-glass{position:sticky;top:0;z-index:19;height:0;visibility:hidden;pointer-events:none}
+.tabbar-glass>span{position:absolute;top:0;right:0;left:0;display:block;height:var(--tabbar-glass-height)}
+.tabbar-glass__tint{background-image:linear-gradient(to bottom,var(--tabbar-surface) 0,var(--tabbar-surface-mid) 100%)}
+.tabbar-glass__blur--wide{-webkit-backdrop-filter:blur(2px) saturate(140%);backdrop-filter:blur(2px) saturate(140%);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 88%,transparent 100%)}
+.tabbar-glass__blur--medium{-webkit-backdrop-filter:blur(6px) saturate(140%);backdrop-filter:blur(6px) saturate(140%);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 68%,transparent 92%);mask-image:linear-gradient(to bottom,#000 0,#000 68%,transparent 92%)}
+.tabbar-glass__blur--focused{-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 46%,transparent 76%);mask-image:linear-gradient(to bottom,#000 0,#000 46%,transparent 76%)}
+.player-tabbar{flex-direction:column}
+.player-tabbar .el-tabs__content{order:2;overflow:visible}
+.player-tabbar .el-tabs__header{order:1;position:sticky;top:0;z-index:20;margin-bottom:0;background-color:transparent}
+.player-tabbar .el-tabs__nav-wrap{position:relative;z-index:1}
+.player-tabbar .el-tabs__nav-wrap:after{display:none}
+.tabbar-identity{display:flex;align-items:center;gap:8px;min-width:0;padding-left:16px;color:var(--text-primary);height:100%}
+.tabbar-update-time{font-size:12px;color:var(--text-secondary);white-space:nowrap;display:none}
+.tabbar-identity-logo{flex:none;width:18px;height:18px;object-fit:contain}
+.tabbar-identity-name{max-width:320px;overflow:hidden;font-size:13px;font-weight:500;text-overflow:ellipsis;white-space:nowrap;max-width:50vw}
+
+/* el-tabs base (from vendor-ui, dark theme) */
+.el-tabs-header{display:flex;align-items:center;justify-content:space-between}
+.el-tabs__header{overflow:hidden;margin-bottom:15px}
+.el-tabs__nav-wrap{overflow:hidden;margin-bottom:-1px;position:relative}
+.el-tabs__nav-wrap:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background-color:var(--el-border-color-light,#e4e7ed)}
+.el-tabs__nav-scroll{overflow:hidden}
+.el-tabs__nav{position:relative;border:none;display:flex;margin-left:0!important;margin-inline:auto}
+.el-tabs__item{padding:0 20px;height:40px;box-sizing:border-box;line-height:40px;display:flex;align-items:center;font-size:14px;color:var(--el-text-color-primary,#303133);background:transparent;border:none;cursor:pointer;transition:border-color .3s,color .3s;padding:0 14px}
+.el-tabs__item:hover{color:var(--pubg-yellow)}
+.el-tabs__item.is-active{color:var(--pubg-yellow);font-weight:500}
+.el-tabs__active-bar{position:absolute;bottom:0;left:0;height:2px;background-color:var(--pubg-yellow);z-index:1;transition:width .3s,transform .3s;list-style:none}
+.el-tabs__content{overflow:hidden;position:relative}
+.player-tabbar .el-tabs__item{padding:0 14px}
+
+/* ===== Tab content & panels (PlayerOverview) ===== */
+.player-tab-content{display:flex;flex-direction:column;gap:16px;padding:20px 0 8px}
+.player-panel{padding:20px 24px;border-radius:var(--radius-xl);background-color:var(--dark-surface)}
+.tab-empty{margin:0;font-size:13px;color:var(--text-secondary)}
+.block-title{margin:0 0 10px;font-size:13px;line-height:1.3;color:var(--text-secondary)}
+.panel-hint{display:flex;align-items:center;gap:6px;margin:0 0 14px;font-size:12px;color:var(--text-secondary)}
+
+/* ===== Section header (PlayerSectionHeader) ===== */
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap;row-gap:8px}
+.section-title{margin:0;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-primary)}
+.section-actions{display:flex;flex:none;align-items:center;gap:12px}
+.section-btn{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0 14px;border:1px solid var(--pubg-yellow);border-radius:var(--radius-lg);background:transparent;color:var(--pubg-yellow);font-size:13px;font-family:inherit;cursor:pointer;transition:background-color .2s,color .2s}
+.section-btn:hover{background-color:var(--pubg-yellow);color:#000}
+
+/* ===== Survival level (PlayerSurvivalLevel) ===== */
+.level-main{min-width:0}
+.level-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:10px}
+.level-current{display:inline-flex;align-items:center;gap:8px}
+.level-tier{width:26px;height:26px;object-fit:contain}
+.level-value{font-size:24px;font-weight:600;line-height:1.2;color:var(--text-primary)}
+.level-next{font-size:13px;color:var(--text-secondary)}
+.level-progress{width:100%}
+.level-progress .el-progress-bar{overflow:hidden;vertical-align:middle;position:relative;display:block;margin-top:4px}
+.level-progress .progress-outer{display:inline-block;width:100%;height:6px;text-align:center;position:relative;vertical-align:middle}
+.level-progress .progress-inner{display:inline-block;width:100%;height:100%;border-radius:100px;background-color:var(--el-border-color-light,#e4e7ed);overflow:hidden;position:relative;vertical-align:top}
+.level-progress .progress-inner-text{white-space:nowrap;position:absolute;left:0;top:0;color:#fff;font-size:12px}
+.level-progress .progress-bar{height:100%;width:0;background-color:var(--pubg-yellow);border-radius:100px;line-height:1;position:relative;transition:width .6s ease}
+.level-meta{display:flex;justify-content:space-between;gap:16px;margin-top:8px;font-size:12px;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+
+/* ===== Match card (MatchCard) ===== */
+.match-list{display:flex;flex-direction:column;gap:8px}
+.match-item{background-color:#282828b3;border-radius:6px;padding:10px 15px;cursor:pointer;display:flex;align-items:center;position:relative;min-height:58px;border:1px solid rgba(80,80,80,.4);box-sizing:border-box;background-position:center;background-size:cover;overflow:hidden}
+.match-item:before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background-color:#222c;z-index:1}
+.match-item>*{position:relative;z-index:2}
+.match-item.victory:before{background-color:#3c2d1499}
+@media (hover:hover) and (pointer:fine){
+  .match-item:not(.latest-match-card):hover{box-shadow:0 4px 12px #0000004d;border-color:#e6a23c80}
+  .match-item:not(.latest-match-card):hover:before{background-color:#19191980}
+}
+.match-last-viewed{position:absolute;top:0;left:0;font-size:11px;color:var(--text-secondary);background:#0006;padding:2px 7px;border-radius:6px 0 4px;z-index:1;pointer-events:none}
+.latest-tag{z-index:3;line-height:1.5}
+.match-rank{display:flex;flex-direction:column;align-items:flex-start;width:80px;min-width:80px;flex-shrink:0;margin-right:15px;padding-right:15px;box-sizing:border-box;border-right:1px solid rgba(60,60,60,.3);gap:3px}
+.rank-number-container{display:flex;align-items:baseline;gap:3px;width:100%}
+.rank-number{font-size:20px;font-weight:600;color:#ccc;text-align:left;line-height:1}
+.rank-number.rank-first{color:#ff7c2a}
+.rank-number.rank-top5,.rank-number.rank-top10{color:#f5c515}
+.rank-total{font-size:13px;color:#aaa;line-height:1}
+.human-team-count{font-size:11px;color:#888}
+.match-time-small{font-size:12px;color:#888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1;margin-top:2px}
+.match-basic-info{display:flex;flex-direction:column;gap:5px;align-items:flex-start;width:100%;flex:1;padding-right:10px;max-width:none}
+.match-map{font-size:16px;font-weight:500;color:#e6e6e6;text-align:left;width:100%;white-space:normal;line-height:1.2;margin-right:15px;font-size:14px}
+.match-map,.match-type{margin-right:10px}
+.match-type{white-space:normal;line-height:1.2;font-size:13px;color:#aaa;text-align:left;font-size:12px}
+.match-stats{display:flex;gap:10px;gap:0px}
+.match-stat-item{display:flex;flex-direction:column;align-items:center;min-width:60px;min-width:50px}
+.match-stat-value{font-size:18px;font-weight:500;color:#e6e6e6;font-size:16px}
+.match-stat-label{font-size:12px;color:#aaa;margin-top:2px;font-size:10px;margin-top:2px;line-height:1.5}
+.survive-stat{min-width:60px}
+.damage-stat{display:flex}
+.kill-stat{width:50px;margin-left:auto;padding-left:10px;padding-left:0}
+.match-item.latest-match-card{font-size:16px;line-height:1.5;border:none}
+.match-item.latest-match-card .match-rank{width:110px;min-width:110px}
+.match-list.recent-list .match-rank{width:110px;min-width:110px}
+.match-item.latest-match-card .match-stat-value,.match-item.latest-match-card .match-stat-label{line-height:1.5}
+
+/* ===== Team list (PlayerOverviewMatch) ===== */
+.team-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:12px;line-height:1.4;color:var(--text-secondary)}
+.team-title{font-size:12px;font-weight:500;color:var(--text-primary)}
+.victory-tag{display:inline-flex;align-items:center;height:20px;padding:0 8px;border:1px solid rgba(230,162,60,.5);border-radius:var(--radius-sm);background-color:rgba(230,162,60,.12);color:#e6a23c;font-size:12px}
+.team-grid{display:grid;grid-template-columns:minmax(0,1fr) repeat(4,auto);align-items:center;column-gap:14px;row-gap:6px;margin-top:8px;font-size:13px;grid-template-columns:minmax(0,1fr) repeat(3,auto);column-gap:12px}
+.team-grid .team-col-head{font-size:12px;color:var(--text-secondary)}
+.member-name{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--text-primary)}
+.member-name.is-me{color:var(--pubg-yellow)}
+.member-link{display:block;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:inherit;text-decoration:none}
+.member-link:hover{color:var(--pubg-yellow);text-decoration:underline}
+.num-col{text-align:right;font-variant-numeric:tabular-nums}
+.assists-col{display:none}
+
+/* ===== Recent stats grid ===== */
+.recent-summary{margin:0 0 12px;font-size:12px;color:var(--text-secondary)}
+.recent-summary .valid-count{margin-left:8px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px;margin:0;gap:14px 8px}
+.stat-grid dt{font-size:12px;line-height:1.2;color:var(--text-secondary);font-size:11px}
+.stat-grid dd{margin:4px 0 0;font-size:20px;font-weight:600;line-height:1.2;color:var(--text-primary);font-variant-numeric:tabular-nums;font-size:16px}
+.stat-item.is-primary dd{color:var(--pubg-yellow)}
+.recent-list{margin-top:12px}
+.match-more{display:flex;justify-content:center;margin-top:16px}
+.match-more .section-btn{width:100%;max-width:320px}
+.match-more .section-btn:disabled{opacity:.55;pointer-events:none;background:transparent;color:var(--pubg-yellow)}
+
+/* ===== Responsive ===== */
+@media (max-width:768px){
+  .player-hero{padding:16px}
+  .hero-head{flex-direction:column;align-items:flex-start;gap:14px}
+  .hero-identity{width:100%}
+  .hero-name{flex:1;font-size:20px}
+  .hero-meta{margin-top:12px}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}
+  .player-panel{padding:10px}
+  .panel-hint{margin-bottom:12px}
+  .stat-grid{gap:14px 8px}
+  .match-rank{width:70px;min-width:70px;margin-right:10px;padding-right:10px;gap:2px}
+  .rank-number{font-size:18px}
+  .match-time-small{font-size:11px}
+  .match-stat-item{min-width:50px}
+  .match-stat-value{font-size:16px}
+  .match-stat-label{font-size:10px;margin-top:2px}
+  .match-map{font-size:14px}
+  .match-type{font-size:12px}
+  .match-stats{gap:0px}
+  .kill-stat{padding-left:0}
+  .team-grid{grid-template-columns:minmax(0,1fr) repeat(3,auto);column-gap:12px}
+}
+@media (max-width:480px){
+  .match-rank{width:65px;min-width:65px;margin-right:8px;padding-right:8px;gap:1px}
+  .rank-number{font-size:16px}
+  .rank-total{font-size:11px}
+  .match-time-small{font-size:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  .el-tabs__active-bar,.el-tabs__item{transition:none}
+}

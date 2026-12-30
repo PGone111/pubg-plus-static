@@ -1,0 +1,15 @@
+{
+  "short_name": "PUBG.PLUS",
+  "name": "PUBG.PLUS",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#121212",
+  "background_color": "#121212",
+  "icons": [
+    {
+      "src": "https://imgheybox.max-c.com/web/bbs/2026/09/17/197605612cc077147f79407e2c651b4d.jpeg?imageMogr2/",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
