@@ -20,7 +20,7 @@ const iconStar = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024
 const iconLink = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="" aria-hidden="true"><path fill="currentColor" d="M715.648 625.152 670.4 579.904l90.496-90.56c75.008-74.944 85.12-186.368 22.656-248.896-62.528-62.464-173.952-52.352-248.96 22.656L444.16 353.6l-45.248-45.248 90.496-90.496c100.032-99.968 251.968-110.08 339.456-22.656 87.488 87.488 77.312 239.424-22.656 339.456l-90.496 90.496zm-90.496 90.496-90.496 90.496C434.624 906.112 282.688 916.224 195.2 828.8c-87.488-87.488-77.312-239.424 22.656-339.456l90.496-90.496 45.248 45.248-90.496 90.56c-75.008 74.944-85.12 186.368-22.656 248.896 62.528 62.464 173.952 52.352 248.96-22.656l90.496-90.496zm0-362.048 45.248 45.248L398.848 670.4 353.6 625.152z"/></svg>';
 const iconWarn = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="" aria-hidden="true"><path fill="currentColor" d="M512 64a448 448 0 1 1 0 896 448 448 0 0 1 0-896m0 832a384 384 0 0 0 0-768 384 384 0 0 0 0 768m48-176a48 48 0 1 1-96 0 48 48 0 0 1 96 0m-48-464a32 32 0 0 1 32 32v288a32 32 0 0 1-64 0V288a32 32 0 0 1 32-32"/></svg>';
 
-// Sample match data for Mrxiaofeng (illustrative)
+// Sample match data for Mrxiaofengliu (illustrative)
 const matches = [
   { rank: 1, total: 16, victory: true, map: 'Erangel', type: '经典模式 · 入门', survive: '32:14', damage: 8420, kills: 12, time: '2026-12-29 21:43', tag: '最新对局' },
   { rank: 5, total: 16, victory: false, map: 'Miramar', type: '经典模式 · 进阶', survive: '24:07', damage: 3160, kills: 6, time: '2026-12-29 21:02', tag: '' },
@@ -58,7 +58,7 @@ const matchCards = matches.map(m => {
 
 // Team list for the latest match (illustrative)
 const teamRows = [
-  { name: 'Mrxiaofeng', me: true, kills: 12, assists: 3, damage: 8420, survive: '32:14' },
+  { name: 'Mrxiaofengliu', me: true, kills: 12, assists: 3, damage: 8420, survive: '32:14' },
   { name: 'ShadowStrike', me: false, kills: 8, assists: 5, damage: 5210, survive: '32:14' },
   { name: 'GhostRider', me: false, kills: 6, assists: 2, damage: 3980, survive: '32:14' },
   { name: 'NightHawk', me: false, kills: 4, assists: 6, damage: 2760, survive: '32:14' },
@@ -83,16 +83,16 @@ const html = `<!doctype html>
 <link rel="stylesheet" href="assets/player.css" />
 <link rel="stylesheet" href="assets/player-result.css" />
 <link rel="stylesheet" href="assets/static-fix.css" />
-<meta name="description" content="PUBG.PLUS 战绩查询 - Mrxiaofeng 的战绩数据。查询PUBG玩家封禁状态、历史战绩数据，支持生涯统计、2D回放等功能。" />
-<meta name="keywords" content="PUBG,绝地求生,封禁查询,战绩查询,Mrxiaofeng,PUBG.PLUS" />
+<meta name="description" content="PUBG.PLUS 战绩查询 - Mrxiaofengliu 的战绩数据。查询PUBG玩家封禁状态、历史战绩数据，支持生涯统计、2D回放等功能。" />
+<meta name="keywords" content="PUBG,绝地求生,封禁查询,战绩查询,Mrxiaofengliu,PUBG.PLUS" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Mrxiaofeng - PUBG.PLUS 战绩查询" />
-<meta property="og:description" content="Mrxiaofeng 的 PUBG 战绩数据：生存等级、近期战绩、对局记录。" />
+<meta property="og:title" content="Mrxiaofengliu - PUBG.PLUS 战绩查询" />
+<meta property="og:description" content="Mrxiaofengliu 的 PUBG 战绩数据：生存等级、近期战绩、对局记录。" />
 <meta property="og:url" content="https://pubg.plus/zh-CN/player" />
 <meta property="og:locale" content="zh_CN" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://pubg.plus/zh-CN/player" />
-<title>Mrxiaofeng - PUBG.PLUS 战绩查询</title>
+<title>Mrxiaofengliu - PUBG.PLUS 战绩查询</title>
 </head>
 <body class="dark">
 <div class="app-container">
@@ -116,7 +116,7 @@ ${mobBtn}
 <div class="player-search-bar">
 <div class="search-field">
 <button type="button" class="field-action" aria-label="历史记录"><i class="el-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="" aria-hidden="true"><path fill="currentColor" d="M512 896a384 384 0 1 0 0-768 384 384 0 0 0 0 768m0 64a448 448 0 1 1 0-896 448 448 0 0 1 0 896"/><path fill="currentColor" d="M480 256a32 32 0 0 1 32 32v256a32 32 0 0 1-64 0V288a32 32 0 0 1 32-32"/><path fill="currentColor" d="M480 512h256q32 0 32 32t-32 32H480q-32 0-32-32t32-32"/></svg></i></button>
-<div class="field-input"><input type="text" value="Mrxiaofeng" placeholder="输入玩家游戏昵称" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" /></div>
+<div class="field-input"><input type="text" value="Mrxiaofengliu" placeholder="输入玩家游戏昵称" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" /></div>
 <button type="button" class="field-clear is-visible" aria-label="清空输入"><i class="el-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="" aria-hidden="true"><path fill="currentColor" d="m466.752 512-90.496-90.496a32 32 0 0 1 45.248-45.248L512 466.752l90.496-90.496a32 32 0 1 1 45.248 45.248L557.248 512l90.496 90.496a32 32 0 1 1-45.248 45.248L512 557.248l-90.496 90.496a32 32 0 0 1-45.248-45.248z"/><path fill="currentColor" d="M512 896a384 384 0 1 0 0-768 384 384 0 0 0 0 768m0 64a448 448 0 1 1 0-896 448 448 0 0 1 0 896"/></svg></i></button>
 <button type="button" class="field-submit">查询</button>
 </div>
@@ -128,7 +128,7 @@ ${mobBtn}
 <div class="hero-head">
 <div class="hero-identity">
 <img class="hero-platform" src="img/platform-steam.png" alt="steam">
-<h1 class="hero-name" title="Mrxiaofeng">Mrxiaofeng</h1>
+<h1 class="hero-name" title="Mrxiaofengliu">Mrxiaofengliu</h1>
 <div class="hero-actions">
 <button type="button" class="hero-action-btn is-fav" aria-label="取消收藏"><i class="el-icon">${iconStar}</i></button>
 <button type="button" class="hero-action-btn" aria-label="复制链接"><i class="el-icon">${iconLink}</i></button>

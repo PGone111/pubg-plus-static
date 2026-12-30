@@ -44,6 +44,12 @@
 .field-submit:hover{background-color:#d89e00;color:var(--dark-bg)}
 .field-submit:active{background-color:#c48f00;color:var(--dark-bg)}
 .query-error{width:100%;max-width:800px;margin:20px 0;box-sizing:border-box;z-index:10}
+.query-error[hidden]{display:none}
+.query-error .el-alert--error.is-light{background-color:#2d1919cc!important;color:#e6e6e6!important}
+.query-error .el-alert__content{padding:5px 0}
+.query-error .el-alert__title{font-size:14px;white-space:normal;word-break:break-word;color:#ff6b6b!important;line-height:1.5}
+.query-error .el-alert__description{margin-top:5px;font-size:12px;color:#ff9696cc!important;line-height:1.4;white-space:pre-line}
+.query-error .el-alert__icon{color:#ff6b6b!important}
 .player-notice{margin-top:16px}
 .player-result{width:100%;max-width:1200px;margin:0 auto}
 .result-search{width:100%}

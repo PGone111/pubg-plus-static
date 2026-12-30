@@ -30,4 +30,12 @@ build('player-result.html', 'player-result-standalone.html',
   ['assets/vendor-ui.css', 'assets/style.css', 'assets/player.css', 'assets/player-result.css', 'assets/static-fix.css'],
   ['app.js', 'player.js', 'player-result.js']);
 
+// menu pages: vendor-ui + style + pages.css + static-fix, only app.js
+const MENU_PAGES = ['map', 'items', 'leaderboard', 'replay', 'status', 'hideout'];
+for (const p of MENU_PAGES) {
+  build(p + '.html', p + '-standalone.html',
+    ['assets/vendor-ui.css', 'assets/style.css', 'assets/pages.css', 'assets/static-fix.css'],
+    ['app.js']);
+}
+
 console.log('done');

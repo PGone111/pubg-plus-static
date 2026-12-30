@@ -144,6 +144,7 @@
 .stat-grid dd{margin:4px 0 0;font-size:20px;font-weight:600;line-height:1.2;color:var(--text-primary);font-variant-numeric:tabular-nums;font-size:16px}
 .stat-item.is-primary dd{color:var(--pubg-yellow)}
 .recent-list{margin-top:12px}
+.player-result.is-not-found > :not(.result-search){display:none}
 .match-more{display:flex;justify-content:center;margin-top:16px}
 .match-more .section-btn{width:100%;max-width:320px}
 .match-more .section-btn:disabled{opacity:.55;pointer-events:none;background:transparent;color:var(--pubg-yellow)}
@@ -159,23 +160,36 @@
   .player-panel{padding:10px}
   .panel-hint{margin-bottom:12px}
   .stat-grid{gap:14px 8px}
-  .match-rank{width:70px;min-width:70px;margin-right:10px;padding-right:10px;gap:2px}
+  .match-item{padding:8px 10px}
+  .match-rank{width:68px;min-width:68px;margin-right:8px;padding-right:6px;gap:2px}
+  .match-list.recent-list .match-rank{width:68px;min-width:68px}
+  .match-list.recent-list .rank-parens{font-size:12px;line-height:1;color:#aaa}
   .rank-number{font-size:18px}
   .match-time-small{font-size:11px}
-  .match-stat-item{min-width:50px}
+  .match-basic-info{padding-right:6px;min-width:0}
+  .match-map,.match-type{margin-right:0}
+  .match-stat-item{min-width:44px}
   .match-stat-value{font-size:16px}
   .match-stat-label{font-size:10px;margin-top:2px}
   .match-map{font-size:14px}
   .match-type{font-size:12px}
   .match-stats{gap:0px}
-  .kill-stat{padding-left:0}
+  .kill-stat{width:44px;padding-left:0}
   .team-grid{grid-template-columns:minmax(0,1fr) repeat(3,auto);column-gap:12px}
 }
 @media (max-width:480px){
-  .match-rank{width:65px;min-width:65px;margin-right:8px;padding-right:8px;gap:1px}
+  .match-item{padding:7px}
+  .match-basic-info{padding-right:0}
+  .match-type{word-break:keep-all}
+  .match-rank{width:62px;min-width:62px;margin-right:6px;padding-right:4px;gap:1px}
+  .match-list.recent-list .match-rank{width:62px;min-width:62px}
+  .match-list.recent-list .rank-parens{font-size:11px}
   .rank-number{font-size:16px}
   .rank-total{font-size:11px}
   .match-time-small{font-size:10px}
+  .match-stat-item{min-width:40px}
+  .match-stat-value{font-size:15px}
+  .kill-stat{width:40px}
 }
 @media (prefers-reduced-motion:reduce){
   .el-tabs__active-bar,.el-tabs__item{transition:none}
